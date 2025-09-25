@@ -1,0 +1,7 @@
+{
+  "trunk": {
+    "name": "harriet-agent",
+    "auth_username": "harriet",
+    "auth_password": "password"
+  }
+}
